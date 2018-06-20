@@ -1,4 +1,4 @@
-        The project **Developer Connector / DevConnector** is a medium sized social network application which contains the profile, login , authentication , posting , liking , dashboard etc.
+The project **Developer Connector / DevConnector** is a medium sized social network application which contains the profile, login , authentication , posting , liking , dashboard etc.
 
 ## The technologies used for the project are
 * **Nodejs/Express**
