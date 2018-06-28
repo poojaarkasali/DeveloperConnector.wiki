@@ -3,6 +3,6 @@
 
 # Overview
 [[Overview]]
+[[Setting Up Required Tools]]
 
 # Let's Get Started
-[[Let's Get Started]]
