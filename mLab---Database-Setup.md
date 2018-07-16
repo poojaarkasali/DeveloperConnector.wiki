@@ -5,3 +5,5 @@ There is a free sandbox account so for the application we can use this.
 For production , you need more space and hence need to pay some amount.
 
 So create an account on mLab and use the free sandbox account which acts as database.
+
+After creating , click on the mongo db and use the **URI** mentioned in it to connect through code.
